@@ -1,0 +1,10 @@
+Side;Mode;Task;Kinematic_Variable;Target_Variable;r;p;N;Controlled_for_Age;q
+Ipsilateral;all;ft;ft_meanamplitude;Ipsilateral_Putamen_Z;0.4464494462236001;0.0007147295459280072;55;True;0.016438779556344166
+Ipsilateral;all;hm;hm_stdamplitude;Ipsilateral_Putamen_Z;-0.44311067870332027;0.0003100931704944488;63;True;0.007132142921372322
+Ipsilateral;all;hm;hm_stdspeed;Ipsilateral_Putamen_Z;-0.30934798103072386;0.014422065690363233;63;True;0.0414634388597943
+Ipsilateral;all;hm;hm_stdrmsvelocity;Ipsilateral_Putamen_Z;-0.3129100749044604;0.013277339775362778;63;True;0.0414634388597943
+Ipsilateral;all;hm;hm_stdclosingspeed;Ipsilateral_Putamen_Z;-0.3115871650403438;0.01369298902775344;63;True;0.0414634388597943
+Ipsilateral;all;hm;hm_cvamplitude;Ipsilateral_Putamen_Z;-0.37375029715030145;0.0027690399271189776;63;True;0.013942163194098708
+Ipsilateral;all;hm;hm_cvspeed;Ipsilateral_Putamen_Z;-0.4119370399117194;0.0008790742118788853;63;True;0.01010935343660718
+Ipsilateral;all;hm;hm_cvrmsvelocity;Ipsilateral_Putamen_Z;-0.3705420891801748;0.0030309050421953713;63;True;0.013942163194098708
+Ipsilateral;all;hm;hm_cvclosingspeed;Ipsilateral_Putamen_Z;-0.37349232947737904;0.0027893255309660316;63;True;0.013942163194098708

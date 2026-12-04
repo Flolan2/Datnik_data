@@ -1,0 +1,24 @@
+Variable,Percentage_Change_Hand Opening,Significant_After_Bonferroni
+meanamplitude,-3.207220536439266,yes
+stdamplitude,-8.473424910059851,no
+meanrmsvelocity,-1.4850674597932958,no
+stdrmsvelocity,-4.07871910263594,yes
+meanopeningspeed,-16.46385501509823,no
+stdopeningspeed,-8.257164938851648,yes
+meanclosingspeed,-18.194333531359227,yes
+stdclosingspeed,-18.37800885365538,no
+meancycleduration,-13.398247887636693,yes
+stdcycleduration,-16.429336349537806,no
+rangecycleduration,5.7478256818700935,no
+amplitudedecay,-13.681279218251522,no
+velocitydecay,-10.777679537598518,no
+ratedecay,9.13933800736443,yes
+cvamplitude,14.07793208126509,yes
+cvcycleduration,-19.004303299118366,yes
+cvrmsvelocity,8.994556301167538,no
+cvopeningspeed,11.45464009000133,yes
+cvclosingspeed,-18.38871452077196,yes
+rate,-8.27607380849368,no
+meanspeed,4.695820884204721,no
+stdspeed,-5.853810041154198,yes
+cvspeed,-8.070756394787045,no

@@ -1,0 +1,5 @@
+Side;Mode;Task;Kinematic_Variable;Target_Variable;r;p;N;Controlled_for_Age;q
+Ipsilateral;pd_only;ft;ft_stdclosingspeed;Ipsilateral_Putamen_Z;0.5188200061813556;0.0033085910201960844;31;True;0.03804879673225497
+Ipsilateral;pd_only;ft;ft_stdcycleduration;Ipsilateral_Putamen_Z;0.5367800713314992;0.0022266878684852136;31;True;0.03804879673225497
+Ipsilateral;pd_only;ft;ft_rangecycleduration;Ipsilateral_Putamen_Z;0.478220159906149;0.007517618726698194;31;True;0.04322630767851462
+Ipsilateral;pd_only;ft;ft_cvcycleduration;Ipsilateral_Putamen_Z;0.48963614445004416;0.006027357250666333;31;True;0.04322630767851462

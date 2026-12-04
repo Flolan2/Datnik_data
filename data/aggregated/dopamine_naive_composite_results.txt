@@ -1,0 +1,23 @@
+Dopamine-naive composite sensitivity analysis (verify_fig3_naive.py)
+Composites defined by kinematic DOMAIN only (no DaT used in feature selection),
+PCA PC1, correlated with contralateral putamen DaT Z (age-adjusted, cluster-robust by patient, n=70 hands).
+
+HAND-MOVEMENT (the task used for the Figure 3 composites):
+  Variability composite (16 feats, PC1 46% var): beta = -0.435, p = 0.0002   [tracks DaT]
+  Speed composite        (6 feats, PC1 70% var): beta = -0.166, p = 0.31     [null]
+  (circular GMM-selected version was: Trait beta = -0.457; State beta = -0.109, p = 0.51)
+
+MATCHED-SIZE SPECIFICITY (k=6, HM, |beta| mean [5th,95th pct]):
+  Variability-only: 0.403 [0.319, 0.464]
+  Speed-only:       0.166
+  Random mix:       0.320 [0.101, 0.448]
+  P(variability > speed) across matched random draws = 1.00
+
+TASK NOTE (finger tapping, for transparency):
+  FT variability composite: beta = -0.093, p = 0.56 (composite dilutes; individual FT amplitude/speed
+  features carry the DaT signal, consistent with Figure 1). The variability->DaT pattern is strongest
+  for hand movements.
+
+Interpretation: the variability-vs-speed dissociation that underlies Figure 3 survives a prespecified,
+dopamine-naive composite definition, so it is not an artefact of selecting features on their DaT correlation.
+This defends the ASSOCIATION; the anatomical (anterior-putamen) localisation still requires the SPECT-image rerun.

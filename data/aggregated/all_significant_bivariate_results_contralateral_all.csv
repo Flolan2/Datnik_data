@@ -1,0 +1,13 @@
+Side;Mode;Task;Kinematic_Variable;Target_Variable;r;p;N;Controlled_for_Age;q
+Contralateral;all;ft;ft_meanamplitude;Contralateral_Putamen_Z;0.4527305370296;0.0005874743060951686;55;True;0.013511909040188877
+Contralateral;all;ft;ft_meanrmsvelocity;Contralateral_Putamen_Z;0.38343306834295676;0.004209912810292743;55;True;0.028643382173064256
+Contralateral;all;ft;ft_meanclosingspeed;Contralateral_Putamen_Z;0.37677414251078817;0.004981457769228566;55;True;0.028643382173064256
+Contralateral;all;ft;ft_cvamplitude;Contralateral_Putamen_Z;-0.38132151720247026;0.004442312624714887;55;True;0.028643382173064256
+Contralateral;all;hm;hm_stdamplitude;Contralateral_Putamen_Z;-0.4584636530943394;0.00017872299540696372;63;True;0.004110628894360166
+Contralateral;all;hm;hm_stdspeed;Contralateral_Putamen_Z;-0.33945436248393873;0.006952222432042969;63;True;0.0228430165624269
+Contralateral;all;hm;hm_stdrmsvelocity;Contralateral_Putamen_Z;-0.3434967792549166;0.006269166161601172;63;True;0.0228430165624269
+Contralateral;all;hm;hm_stdclosingspeed;Contralateral_Putamen_Z;-0.3206930044297411;0.011045469713984141;63;True;0.031755725427704405
+Contralateral;all;hm;hm_cvamplitude;Contralateral_Putamen_Z;-0.36485996585573943;0.0035491278073689738;63;True;0.01632598791389728
+Contralateral;all;hm;hm_cvspeed;Contralateral_Putamen_Z;-0.43188828090970693;0.0004564727060609483;63;True;0.005249436119700905
+Contralateral;all;hm;hm_cvrmsvelocity;Contralateral_Putamen_Z;-0.3945327649226585;0.0015081151290629931;63;True;0.00867166199211221
+Contralateral;all;hm;hm_cvclosingspeed;Contralateral_Putamen_Z;-0.3969467412743628;0.001401741724345088;63;True;0.00867166199211221

@@ -1,0 +1,10 @@
+Metric;Value
+Number of unique patients;20.0
+Number of hand observations (N);40.0
+Mean Age (years);58.95
+Std Dev Age (years);12.4
+Percentage Male (%);90.0
+Mean Ipsilateral Putamen Z-score;-3.68
+Std Dev Ipsilateral Putamen Z-score;1.04
+Min Ipsilateral Putamen Z-score;-5.5
+Max Ipsilateral Putamen Z-score;-1.28
