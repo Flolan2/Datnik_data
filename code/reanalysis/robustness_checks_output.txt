@@ -1,0 +1,22 @@
+A) mean-of-z composites vs DaT (age-adjusted, cluster-robust), all OFF hands and PD only
+  all hm: Variability_CV -0.42 (p=0.001) | Variability_SD -0.38 (p=0.002) | Speed -0.16 (p=0.349) | n=32
+  all ft: Variability_CV -0.29 (p=0.154) | Variability_SD +0.09 (p=0.633) | Speed -0.28 (p=0.029) | n=29
+  PD  hm: Variability_CV -0.37 (p=0.012) | Variability_SD -0.25 (p=0.128) | Speed -0.18 (p=0.266) | n=19
+  PD  ft: Variability_CV -0.20 (p=0.212) | Variability_SD +0.18 (p=0.295) | Speed -0.34 (p=0.106) | n=17
+B) domain difference within task, fully interacted (DaT and age by domain), same hands
+  hm Variability_CV slope -0.422 vs Speed slope -0.160: difference -0.262, 95% CI [-0.58, +0.05], p=0.105, patients 32
+  hm Variability_SD slope -0.379 vs Speed slope -0.160: difference -0.218, 95% CI [-0.67, +0.24], p=0.348, patients 32
+  ft Variability_CV slope -0.288 vs Speed slope -0.282: difference -0.006, 95% CI [-0.39, +0.37], p=0.977, patients 29
+  ft Variability_SD slope +0.092 vs Speed slope -0.282: difference +0.374, 95% CI [-0.16, +0.91], p=0.167, patients 29
+C) manuscript taxonomy + median imputation (as verify_fig3_naive.py: 16 variability vs 6 speed features, PC1), HM: difference test
+  hm: variability(16) slope -0.433 vs speed(6) slope -0.165: difference -0.268, p=0.156, hands 70
+  ft: variability(16) slope -0.093 vs speed(6) slope -0.261: difference +0.168, p=0.374, hands 70
+D) within-patient levodopa response in Dataset 1 (patient means of both hands), mean-of-z composites scaled on OFF
+  raw sanity, PD patients, hm_meanspeed OFF vs ON mean: 1.103 -> 1.317 | hm_cvspeed: 0.305 -> 0.248
+  all paired hm: Variability_CV +0.35 SD (dz 0.60, p=0.018) | Variability_SD +0.13 SD (dz 0.20, p=0.473) | Speed +0.37 SD (dz 0.50, p=0.032) | speed vs CV-variability improvement: diff +0.02 SD, paired t p=0.871 | n=21
+  all paired ft: Variability_CV +0.18 SD (dz 0.22, p=0.551) | Variability_SD -0.10 SD (dz -0.15, p=0.832) | Speed +0.52 SD (dz 0.57, p=0.048) | speed vs CV-variability improvement: diff +0.34 SD, paired t p=0.089 | n=18
+  PD only    hm: Variability_CV +0.36 SD (dz 0.59, p=0.034) | Variability_SD +0.09 SD (dz 0.14, p=0.734) | Speed +0.50 SD (dz 0.79, p=0.003) | speed vs CV-variability improvement: diff +0.14 SD, paired t p=0.296 | n=18
+  PD only    ft: Variability_CV +0.29 SD (dz 0.37, p=0.193) | Variability_SD -0.04 SD (dz -0.06, p=0.706) | Speed +0.64 SD (dz 0.67, p=0.021) | speed vs CV-variability improvement: diff +0.36 SD, paired t p=0.116 | n=16
+E) Datasets 2 and 3: improvement in baseline-SD units, speed vs CV-variability composite (mean of features), paired within patient
+  levodopa n=122: Variability_CV +0.18 SD (dz 0.23, p=0.0429) | Variability_SD -0.32 SD (dz -0.36, p=0.0001) | Speed +0.51 SD (dz 0.72, p=0.0000) | speed minus CV-variability: +0.33 SD, paired t p=0.0000
+  DBS      n=15: Variability_CV +0.44 SD (dz 0.52, p=0.0637) | Variability_SD +0.06 SD (dz 0.05, p=0.9780) | Speed +1.11 SD (dz 1.35, p=0.0003) | speed minus CV-variability: +0.67 SD, paired t p=0.0869

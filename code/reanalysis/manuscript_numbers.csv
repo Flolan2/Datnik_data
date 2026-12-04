@@ -1,0 +1,63 @@
+section,quantity,estimate,ci_low,ci_high,p,n,note
+1 DaT coupling,all | hm | variability_CV,-0.42359963667417994,-0.6766555480016148,-0.1705437253467451,0.0010349252854022224,32,63 hands
+1 DaT coupling,all | hm | variability_SD,-0.38012096939549556,-0.6232568098647376,-0.13698512892625345,0.002182332425731968,32,63 hands
+1 DaT coupling,all | hm | speed,-0.16087048972764867,-0.4976262853450321,0.17588530588973478,0.34912499267102515,32,63 hands
+1 DaT coupling,all | hm | amplitude,-0.16595688631658703,-0.47116739831425825,0.13925362568108415,0.28654938453000955,32,63 hands
+1 DaT coupling,all | ft | variability_CV,-0.28907230287135705,-0.6864553869732176,0.10831078123050353,0.15393879578918043,29,55 hands
+1 DaT coupling,all | ft | variability_SD,0.09238440091690645,-0.286547715609511,0.4713165174433239,0.6327618798607062,29,55 hands
+1 DaT coupling,all | ft | speed,-0.28344586660353166,-0.5375018745481381,-0.02938985865892524,0.028764599096835826,29,55 hands
+1 DaT coupling,all | ft | amplitude,-0.46735768864871546,-0.7057933317650422,-0.2289220455323887,0.00012217253300083472,29,55 hands
+1 DaT coupling,PD subset | hm | variability_CV,-0.3672785433134105,-0.652837845080033,-0.08171924154678795,0.011707110360123906,19,38 hands
+1 DaT coupling,PD subset | hm | variability_SD,-0.2495512511133286,-0.5708907473400626,0.07178824511340537,0.12798354476313525,19,38 hands
+1 DaT coupling,PD subset | hm | speed,-0.17707188906547167,-0.4891547037966928,0.13501092566574946,0.26611275271225676,19,38 hands
+1 DaT coupling,PD subset | hm | amplitude,-0.2698536198119346,-0.5408007098130997,0.00109347018923045,0.05093178278824874,19,38 hands
+1 DaT coupling,PD subset | ft | variability_CV,-0.20211451264901745,-0.5196963062205197,0.11546728092248473,0.21226744265577258,17,31 hands
+1 DaT coupling,PD subset | ft | variability_SD,0.1795881710339743,-0.15662786253661765,0.5158042046045662,0.295143257497145,17,31 hands
+1 DaT coupling,PD subset | ft | speed,-0.34067834245781425,-0.7533963224730174,0.07203963755738879,0.1056941457450479,17,31 hands
+1 DaT coupling,PD subset | ft | amplitude,-0.452300495763473,-0.7142377435856446,-0.19036324794130127,0.0007134167615551704,17,31 hands
+1 slope difference,hm | variability_CV minus speed,-0.26167612007596364,-0.5776065534664381,0.05425431331451086,0.10450777545196593,32,
+1 slope difference,hm | variability_SD minus speed,-0.21837171669404548,-0.6745795559353698,0.23783612254727876,0.348156837319184,32,
+1 slope difference,hm | amplitude minus speed,-0.005066010147827092,-0.3023048284177665,0.2921728081221123,0.973351797625661,32,
+1 slope difference,ft | variability_CV minus speed,-0.005600567458304886,-0.38508498855609957,0.3738838536394898,0.976923726679005,29,
+1 slope difference,ft | variability_SD minus speed,0.37410230311458303,-0.15683137401157643,0.9050359802407425,0.16727454058951463,29,
+1 slope difference,ft | amplitude minus speed,-0.18306624597062593,-0.43552703903269796,0.0693945470914461,0.15525175241253356,29,
+1 task difference,variability_CV | hm minus ft,-0.13182137026433768,-0.5365718960054543,0.2729291554767789,0.5232577053854994,26,
+1 task difference,variability_SD | hm minus ft,-0.4942936565500226,-0.988014767568959,-0.0005725455310862659,0.049734913905799594,26,
+1 task difference,speed | hm minus ft,0.22895865908254207,-0.07512513801439633,0.5330424561794804,0.14001184610474776,26,
+1 task difference,amplitude | hm minus ft,0.34097998508745064,0.012082141603706631,0.6698778285711946,0.04215732747576851,26,
+2 therapy response,levodopa | variability_CV improvement (baseline SD),0.18167216076345308,,,0.04288443466102917,122,dz 0.23
+2 therapy response,levodopa | variability_SD improvement (baseline SD),-0.3206855793527402,,,0.00010677788431620704,122,dz -0.36
+2 therapy response,levodopa | speed improvement (baseline SD),0.5100115262261409,,,3.623337658183094e-11,122,dz 0.72
+2 therapy response,levodopa | amplitude improvement (baseline SD),0.2905847083812337,,,0.002051995015105272,122,dz 0.28
+2 therapy response,levodopa | speed minus variability_CV,0.32833936546268777,0.18012339594322405,0.4765553349821515,2.951010293297202e-05,122,
+2 therapy response,levodopa | speed minus amplitude,0.21942681784490714,0.06471096182478503,0.37414267386502925,0.006309345056239395,122,
+2 therapy response,DBS | variability_CV improvement (baseline SD),0.4354178136287983,,,0.063720703125,15,dz 0.52
+2 therapy response,DBS | variability_SD improvement (baseline SD),0.06001563330682035,,,0.97796630859375,15,dz 0.05
+2 therapy response,DBS | speed improvement (baseline SD),1.109529062537761,,,0.00030517578125,15,dz 1.35
+2 therapy response,DBS | amplitude improvement (baseline SD),0.4948015052768703,,,0.01507568359375,15,dz 0.66
+2 therapy response,DBS | speed minus variability_CV,0.6741112489089628,-0.043520969946042376,1.391743467763968,0.08688854647871935,15,
+2 therapy response,DBS | speed minus amplitude,0.6147275572608907,-0.014154987414743636,1.2436101019365249,0.07602870705942079,15,
+3 within Dataset 1,all paired | hm | variability_CV improvement ON vs OFF (OFF SD),0.3494478068263079,,,0.017546653747558594,21,dz 0.60
+3 within Dataset 1,all paired | hm | variability_SD improvement ON vs OFF (OFF SD),0.12828169481047041,,,0.47333431243896484,21,dz 0.20
+3 within Dataset 1,all paired | hm | speed improvement ON vs OFF (OFF SD),0.3725829854612351,,,0.03191947937011719,21,dz 0.50
+3 within Dataset 1,all paired | hm | amplitude improvement ON vs OFF (OFF SD),0.27751440879560585,,,0.14696407318115234,21,dz 0.36
+3 within Dataset 1,all paired | hm | speed minus variability_CV,0.023135178634927245,,,0.8711633575709435,21,
+3 within Dataset 1,all paired | ft | variability_CV improvement ON vs OFF (OFF SD),0.18220088964858785,,,0.550872802734375,18,dz 0.22
+3 within Dataset 1,all paired | ft | variability_SD improvement ON vs OFF (OFF SD),-0.09793061784180823,,,0.83172607421875,18,dz -0.15
+3 within Dataset 1,all paired | ft | speed improvement ON vs OFF (OFF SD),0.5180826118880852,,,0.04827880859375,18,dz 0.57
+3 within Dataset 1,all paired | ft | amplitude improvement ON vs OFF (OFF SD),0.09417444779528214,,,0.6705245971679688,18,dz 0.10
+3 within Dataset 1,all paired | ft | speed minus variability_CV,0.3358817222394974,,,0.08941965538973187,18,
+3 within Dataset 1,PD subset | hm | variability_CV improvement ON vs OFF (OFF SD),0.36024505182488503,,,0.03423309326171875,18,dz 0.59
+3 within Dataset 1,PD subset | hm | variability_SD improvement ON vs OFF (OFF SD),0.09480594780710577,,,0.7337265014648438,18,dz 0.14
+3 within Dataset 1,PD subset | hm | speed improvement ON vs OFF (OFF SD),0.5041381170665454,,,0.0028076171875,18,dz 0.79
+3 within Dataset 1,PD subset | hm | amplitude improvement ON vs OFF (OFF SD),0.27172378905243505,,,0.2645263671875,18,dz 0.33
+3 within Dataset 1,PD subset | hm | speed minus variability_CV,0.14389306524166032,,,0.2958037871344274,18,
+3 within Dataset 1,PD subset | ft | variability_CV improvement ON vs OFF (OFF SD),0.2863260911945958,,,0.19281005859375,16,dz 0.37
+3 within Dataset 1,PD subset | ft | variability_SD improvement ON vs OFF (OFF SD),-0.03771387227431433,,,0.705718994140625,16,dz -0.06
+3 within Dataset 1,PD subset | ft | speed improvement ON vs OFF (OFF SD),0.6414346784682684,,,0.021392822265625,16,dz 0.67
+3 within Dataset 1,PD subset | ft | amplitude improvement ON vs OFF (OFF SD),0.12385078765021125,,,0.668548583984375,16,dz 0.14
+3 within Dataset 1,PD subset | ft | speed minus variability_CV,0.35510858727367256,,,0.11626106647782422,16,
+3 DaT slope OFF vs ON,hm | variability_CV,-0.3130634174253508,,,0.18740188136545854,21,"slope OFF -0.31, ON -0.17; p = interaction"
+3 DaT slope OFF vs ON,hm | speed,-0.21117115766453307,,,0.13458275982519816,21,"slope OFF -0.21, ON +0.04; p = interaction"
+3 DaT slope OFF vs ON,ft | variability_CV,-0.30973296984100906,,,0.00870252376675994,18,"slope OFF -0.31, ON +0.04; p = interaction"
+3 DaT slope OFF vs ON,ft | speed,-0.326336417896285,,,0.01676371481102558,18,"slope OFF -0.33, ON -0.03; p = interaction"
