@@ -107,3 +107,8 @@ from dates and are not runnable from the public tables.
 ## Citation
 
 Please cite the associated article (reference to be added on publication).
+
+## License
+
+The code is released under the MIT License (see `LICENSE`).
+The data in `data/` and the result tables in `code/reanalysis/` (`.csv` and `.txt` files) are released under the Creative Commons Attribution 4.0 International License (CC BY 4.0; see `data/LICENSE` and https://creativecommons.org/licenses/by/4.0/).
